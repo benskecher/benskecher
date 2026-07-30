@@ -1,9 +1,9 @@
 # 💫 About Me
 
-👨‍💻 Fullstack Software Engineer
-🖼️ Frontend: React (Next.js)
-🛠️ Backend: Node.js (Express/Drizzle/NestJS)
-❤︎ Love building scalable and production‑grade web apps with clean code, CI/CD, and cloud infrastructure.
+👨‍💻 Fullstack Software Engineer <br>
+🖼️ Frontend: React (Next.js) <br>
+🛠️ Backend: Node.js (Express/Drizzle/NestJS) <br>
+❤︎ Love building scalable and production‑grade web apps with clean code, CI/CD, and cloud infrastructure. <br>
 🔥 Passionate about turning complex requirements into polished user experiences.
 
 ## 🌐 Socials
